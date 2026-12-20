@@ -164,3 +164,15 @@ Generated code and changes were reviewed and tested during development. API func
 ## Conclusion
 
 DueTrack provides a straightforward solution for managing everyday tasks and deadlines. The project demonstrates the integration of React, Express, Node.js, and MongoDB to build a full-stack web application.
+
+## Application Screenshots
+
+### Dashboard
+![DueTrack Dashboard](screenshots/dashboard.png)
+
+### Task Creation Form
+![Task Form](screenshots/task-form.png)
+
+### Search and Filters
+![Search and Filters](screenshots/search-filters.png)
+
