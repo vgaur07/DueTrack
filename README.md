@@ -176,3 +176,22 @@ DueTrack provides a straightforward solution for managing everyday tasks and dea
 ### Search and Filters
 ![Search and Filters](screenshots/search-filters.png)
 
+## AI-Assisted Development Experience – Code0
+
+Code0, an AI coding assistant integrated into VS Code, was used during the development of DueTrack.
+
+### Activities performed with Code0
+
+1. **Backend Setup:** Assisted with setting up the Express server and MongoDB connection. The server startup and database connection were independently verified.
+
+2. **REST API Development:** Assisted with implementing CRUD operations for task management. GET, POST, PUT and DELETE endpoints were tested using Thunder Client.
+
+3. **Frontend Development:** Assisted with developing the React dashboard and task management interface. The application was checked in the browser.
+
+4. **UI Improvements:** Assisted with improving the task form, dropdowns, date picker and dashboard styling. Changes were manually verified.
+
+5. **Debugging and Feature Improvements:** Assisted with troubleshooting MongoDB connection issues and implementing search, filters, overdue detection and task descriptions. These features were tested in the application.
+
+### Learning Outcome
+
+The development process helped me understand how AI coding assistants can support full-stack development. I learned the importance of reviewing generated code, testing APIs, debugging errors and independently verifying application functionality.
